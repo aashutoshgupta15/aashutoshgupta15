@@ -57,7 +57,7 @@ def tile(p, name, hi, mid, lo):
 
 
 def hero(file, w, h, wide):
-    p = Picture(w, h, "Aashutosh Gupta. I design and build products.")
+    p = Picture(w, h, "Aashutosh Gupta. I design, build and grow products.")
     dots(p)
     m = 24 if wide else 16
 
@@ -98,41 +98,75 @@ def hero(file, w, h, wide):
     )
 
     # ---- the sentence: each verb is set the way it works
-    big = 84 if wide else 58
-    y1 = 158 if wide else 158
+    big = 82 if wide else 52
+    y1 = 150 if wide else 154
     say = 4.55
-
-    def word(words, x, y, size, name="sans", spacing=0, t=0.0, fill=CREAM):
-        p.add(f'<g class="say" style="animation-delay:{n(say + t)}s">{p.text(words, x, y, size, name, fill, spacing=spacing)}</g>')
-        return x + width(words, name, size, spacing)
-
     tight = -big * 0.035
-    x = word("I ", m, y1, big, spacing=tight)
-    ds = big * 1.3
-    dx = x + 8
-    dw = width("design", "serif", ds, -ds * 0.01)
-    word("design", dx, y1, ds, "serif", -ds * 0.01, 0.12, ORANGE)
-    fx, fy, fw, fh = dx - 8, y1 - ds * 0.76, dw + 18, ds * 1.03
-    handles = "".join(
-        f'<rect x="{n(hx - 4)}" y="{n(hy - 4)}" width="8" height="8" fill="{INK}" stroke="{ORANGE}" stroke-width="1.500"/>'
-        for hx in (fx, fx + fw) for hy in (fy, fy + fh)
-    )
-    p.add(f'<g style="animation:in .2s 6.35s backwards"><rect x="{n(fx)}" y="{n(fy)}" width="{n(fw)}" height="{n(fh)}" fill="none" stroke="{ORANGE}" stroke-width="1.500"/>{handles}</g>')
-    y2 = y1 + (106 if wide else 88)
-    x = word("and ", m, y2, big if wide else big * 0.94, spacing=tight, t=0.24)
-    bs = big * 0.9
-    bw = width("build", "mono", bs, -bs * 0.04)
-    bx = x + 8
-    p.add(f'<g class="say" style="animation-delay:{n(say + 0.36)}s"><rect x="{n(bx - 8)}" y="{n(y2 - bs * 0.86)}" width="{n(bw + bs * 0.5 + 14)}" height="{n(bs * 1.12)}" rx="8" fill="{PANEL}" stroke="{LINE}"/>'
-          + p.text("build", bx, y2, bs, "mono", CREAM, spacing=-bs * 0.04)
-          + f'<rect x="{n(bx + bw + 4)}" y="{n(y2 - bs * 0.68)}" width="{n(bs * 0.4)}" height="{n(bs * 0.78)}" fill="{ORANGE}" style="animation:blink 1.1s step-end infinite"/></g>')
-    if wide:
-        word("products.", bx + bw + bs * 0.5 + 24, y2, big, spacing=tight, t=0.48)
-        last = y2
-    else:
-        last = y2 + 74
-        word("products.", m, last, big, spacing=tight, t=0.48)
     p.css.append(".say{animation:say .5s cubic-bezier(.2,.8,.2,1) backwards}@keyframes say{from{opacity:0;transform:translateY(18px)}}")
+
+    def group(t, *parts):
+        p.add(f'<g class="say" style="animation-delay:{n(say + t)}s">', *parts, "</g>")
+
+    def word(words, x, y, t):
+        group(t, p.text(words, x, y, big, "sans", spacing=tight))
+        return x + width(words, "sans", big, tight)
+
+    def design(x, y, t):
+        size = big * 1.3
+        long = width("design", "serif", size, -size * 0.01)
+        group(t, p.text("design", x + 8, y, size, "serif", ORANGE, spacing=-size * 0.01))
+        fx, fy, fw, fh = x, y - size * 0.76, long + 18, size * 1.03
+        handles = "".join(
+            f'<rect x="{n(hx - 4)}" y="{n(hy - 4)}" width="8" height="8" fill="{INK}" stroke="{ORANGE}" stroke-width="1.500"/>'
+            for hx in (fx, fx + fw) for hy in (fy, fy + fh)
+        )
+        p.add(f'<g style="animation:in .2s 6.35s backwards"><rect x="{n(fx)}" y="{n(fy)}" width="{n(fw)}" height="{n(fh)}" fill="none" stroke="{ORANGE}" stroke-width="1.500"/>{handles}</g>')
+        return x + fw + 6, (fx, fy, fw, fh)
+
+    def build(x, y, t):
+        size = big * 0.9
+        long = width("build", "mono", size, -size * 0.04)
+        group(
+            t,
+            f'<rect x="{n(x)}" y="{n(y - size * 0.86)}" width="{n(long + size * 0.5 + 16)}" height="{n(size * 1.12)}" rx="8" fill="{PANEL}" stroke="{LINE}"/>',
+            p.text("build", x + 8, y, size, "mono", CREAM, spacing=-size * 0.04),
+            f'<rect x="{n(x + long + 11)}" y="{n(y - size * 0.68)}" width="{n(size * 0.4)}" height="{n(size * 0.78)}" fill="{ORANGE}" style="animation:blink 1.1s step-end infinite"/>',
+        )
+        return x + long + size * 0.5 + 16
+
+    def grow(x, y, t):
+        parts, tops = [], []
+        for letter, part in zip("grow", (0.76, 0.88, 1.02, 1.18)):
+            size = big * part
+            parts.append(p.text(letter, x, y, size, "sans", CREAM))
+            long = width(letter, "sans", size, -size * 0.03)
+            tops.append((x + long / 2, y - size * 0.53 - big * 0.2))
+            x += long
+        d = "M" + "L".join(f"{n(a)} {n(b)}" for a, b in tops)
+        (a, b), r = tops[-1], big * 0.17
+        group(
+            t, *parts,
+            f'<path d="{d}" fill="none" stroke="{ORANGE}" stroke-width="{n(big * 0.055)}" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" style="animation:draw .7s {n(say + t + 0.35)}s ease-out backwards"/>',
+            f'<path d="M{n(a - r * 1.15)} {n(b - r * 0.2)}L{n(a)} {n(b)}L{n(a - r * 0.35)} {n(b + r * 1.05)}" fill="none" stroke="{ORANGE}" stroke-width="{n(big * 0.055)}" stroke-linecap="round" stroke-linejoin="round" style="animation:in .2s {n(say + t + 0.95)}s backwards"/>',
+        )
+        return x
+    p.css.append("@keyframes draw{from{stroke-dashoffset:1}}")
+
+    space = big * 0.22
+    x = word("I", m, y1, 0) + space
+    x, (fx, fy, fw, fh) = design(x, y1, 0.12)
+    x = word(",", x - 2, y1, 0.12) + space
+    if wide:
+        build(x, y1, 0.24)
+        y2 = y1 + 116
+        x = word("and", m, y2, 0.36) + space
+        x = grow(x, y2, 0.48) + space
+        word("products.", x, y2, 0.6)
+    else:
+        y2, y3 = y1 + 76, y1 + 160
+        word("and", build(m, y2, 0.24) + space, y2, 0.36)
+        x = grow(m, y3, 0.48) + space * 0.8
+        word("products.", x, y3, 0.6)
 
     # ---- fire, and the name that stands in it
     flames(p, 150 if wide else 120, 5 if wide else 4)
@@ -192,17 +226,18 @@ def hero(file, w, h, wide):
 
     # ---- the hand
     hx, hy = nx + (ox + 3.7) * k, ny + 4.2 * k
-    rx, ry = fx + fw + 4, fy + fh * 0.42
+    cx, cy = fx + fw + 2, fy + fh + 2
+    rx, ry = (w - 158, y1 - 34) if wide else (fx + fw + 34, fy + fh * 0.3)
     you = "Aashutosh"
     p.add(f'<g transform="translate({n(rx)} {n(ry)})"><g id="hand">{pointer(p, you)}</g></g>')
     q = lambda x, y: f"transform:translate({n(x - rx)}px,{n(y - ry)}px)"
     p.css.append(
-        "#hand{animation:hand 3s 3.500s cubic-bezier(.4,0,.2,1) backwards}"
-        f"@keyframes hand{{0%{{{q(w + 60, h * 0.55)}}}30%,37%{{{q(hx + dxo * k, hy + dyo * k)}}}"
-        f"60%,72%{{{q(hx, hy)}}}100%{{transform:none}}}}"
+        "#hand{animation:hand 4s 3.500s cubic-bezier(.4,0,.2,1) backwards}"
+        f"@keyframes hand{{0%{{{q(w + 60, h * 0.55)}}}22%,28%{{{q(hx + dxo * k, hy + dyo * k)}}}"
+        f"45%,52%{{{q(hx, hy)}}}72%,80%{{{q(cx, cy)}}}100%{{transform:none}}}}"
     )
     p.save(file)
 
 
 hero("hero.svg", 820, 500, True)
-hero("hero-small.svg", 400, 520, False)
+hero("hero-small.svg", 400, 500, False)
