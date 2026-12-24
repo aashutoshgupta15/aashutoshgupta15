@@ -1,31 +1,13 @@
-// Draws the pictures of the README. The workflow "Commit blocks" runs it every day.
-//   GITHUB_TOKEN=... node commit-blocks/render.mjs <login>
-//   node commit-blocks/render.mjs --days days.json     draws from a file: [{ date, count }]
-import { readFile, writeFile } from "node:fs/promises";
-import { drawGraph } from "./graph.mjs";
+// Draws the pictures of the README again: node commit-blocks/render.mjs
+import { writeFile } from "node:fs/promises";
+import { drawName } from "./name.mjs";
 import { drawStack } from "./stack.mjs";
 
-const fetchDays = async (login) => {
-  const response = await fetch("https://api.github.com/graphql", {
-    method: "POST",
-    headers: { authorization: `bearer ${process.env.GITHUB_TOKEN}`, "content-type": "application/json" },
-    body: JSON.stringify({
-      query: `query ($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
-        weeks { contributionDays { date contributionCount } } } } } }`,
-      variables: { login },
-    }),
-  });
-  const { data, errors } = await response.json();
-  if (!data?.user) throw new Error(`GitHub gave no calendar: ${JSON.stringify(errors ?? response.status)}`);
-  return data.user.contributionsCollection.contributionCalendar.weeks.flatMap((week) =>
-    week.contributionDays.map((day) => ({ date: day.date, count: day.contributionCount })),
-  );
-};
+// The O lands last, because it is the odd one.
+const name = { word: "AASHUTOSH", last: 6, title: "Aashutosh Gupta", line: "I design and build products." };
 
-const [first, second] = process.argv.slice(2);
-const days = first === "--days" ? JSON.parse(await readFile(second, "utf8")) : await fetchDays(first);
 const save = (file, svg) => writeFile(new URL(file, import.meta.url), svg);
-await save("graph.svg", drawGraph(days, { width: 820, height: 320 }));
-await save("graph-small.svg", drawGraph(days, { width: 400, height: 290 }));
+await save("name.svg", drawName({ ...name, width: 820, height: 310 }));
+await save("name-small.svg", drawName({ ...name, width: 400, height: 280 }));
 await save("stack.svg", drawStack(820));
 await save("stack-small.svg", drawStack(400));

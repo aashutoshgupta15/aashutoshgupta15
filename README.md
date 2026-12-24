@@ -1,11 +1,9 @@
 <a href="https://oddpixels.vercel.app/components/commit-blocks">
   <picture>
-    <source media="(max-width: 600px)" srcset="commit-blocks/graph-small.svg">
-    <img src="commit-blocks/graph.svg" width="100%" alt="My GitHub contributions of the last year, falling into place as blocks. The longest streak lands last, in gold.">
+    <source media="(max-width: 600px)" srcset="commit-blocks/name-small.svg">
+    <img src="commit-blocks/name.svg" width="100%" alt="Aashutosh Gupta. I design and build products. Blocks fall into a tower, the tower tips over, and it spells AASHUTOSH.">
   </picture>
 </a>
-
-## I design and build products.
 
 I like knowing a little about everything and a lot about solving things. I'm an ECE student at IIIT Allahabad, self-taught in everything else, and comfortable jumping between hardware, software and design.
 
@@ -13,7 +11,7 @@ I like knowing a little about everything and a lot about solving things. I'm an 
 
 ## Things I've made
 
-**[Oddpixels](https://github.com/aashutoshgupta15/odd.pixels)** is my open source collection of animated UI components for React and HTML. The falling blocks above are [one of them](https://oddpixels.vercel.app/components/commit-blocks):
+**[Oddpixels](https://github.com/aashutoshgupta15/odd.pixels)** is my open source collection of animated UI components for React and HTML. The falling blocks above come from one of them, [Commit blocks](https://oddpixels.vercel.app/components/commit-blocks), which does this with a year of contributions:
 
 ```bash
 npx shadcn@latest add aashutoshgupta15/odd.pixels/commit-blocks
