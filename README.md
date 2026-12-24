@@ -1,29 +1,19 @@
-<a href="https://oddpixels.vercel.app/components/commit-blocks">
-  <picture>
-    <source media="(max-width: 600px)" srcset="commit-blocks/name-small.svg">
-    <img src="commit-blocks/name.svg" width="100%" alt="Aashutosh Gupta. I design and build products. Blocks fall into a tower, the tower tips over, and it spells AASHUTOSH.">
-  </picture>
-</a>
+<picture><source media="(max-width: 600px)" srcset="art/hero-small.svg"><img src="art/hero.svg" width="100%" alt="GET /aashutosh, 200 OK. I design and build products. Blocks fall out of the backend and spell AASHUTOSH, and a cursor puts the last letter in its place."></picture>
 
-I like knowing a little about everything and a lot about solving things. I'm an ECE student at IIIT Allahabad, self-taught in everything else, and comfortable jumping between hardware, software and design.
+I like knowing a little about everything and a lot about solving things. I'm an ECE student at IIIT Allahabad, self-taught in everything else. I also wrote **The UX Research Playbook**, a 392-page guide for teams without a researcher.
 
-**[Portfolio](https://aashutoshgupta15githubio.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aashutosh-gupta-link)** &nbsp;·&nbsp; **[Oddpixels](https://oddpixels.vercel.app)**
+<a href="https://aashutoshgupta15githubio.vercel.app"><img src="art/button-portfolio.svg" height="44" alt="Portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/aashutosh-gupta-link"><img src="art/button-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+<a href="https://oddpixels.vercel.app"><img src="art/button-components.svg" height="44" alt="Components"></a>
+
+## From the first sketch to the last query
+
+<picture><source media="(max-width: 600px)" srcset="art/stack-small.svg"><img src="art/stack.svg" width="100%" alt="What I work with. Design: Figma, Photoshop, Illustrator, Procreate. Interface: React, Next.js, TypeScript. Services: Node.js, Python, FastAPI, C++. Data: PostgreSQL, Redis, Docker."></picture>
 
 ## Things I've made
 
-**[Oddpixels](https://github.com/aashutoshgupta15/odd.pixels)** is my open source collection of animated UI components for React and HTML. The falling blocks above come from one of them, [Commit blocks](https://oddpixels.vercel.app/components/commit-blocks), which does this with a year of contributions:
+<a href="https://github.com/aashutoshgupta15/odd.pixels"><picture><source media="(max-width: 600px)" srcset="art/oddpixels-small.svg"><img src="art/oddpixels.svg" width="100%" alt="Oddpixels: animated UI components for React and HTML, open source."></picture></a>
 
-```bash
-npx shadcn@latest add aashutoshgupta15/odd.pixels/commit-blocks
-```
+<a href="https://github.com/aashutoshgupta15/Ticket_system"><picture><source media="(max-width: 600px)" srcset="art/encore-small.svg"><img src="art/encore.svg" width="100%" alt="Encore: a ticketing platform in microservices. 50 requests race for the last ticket, and exactly one of them gets it."></picture></a>
 
-**[GraphicGig](https://github.com/opencodeiiita/GraphicGig)** is an open source project I maintained at GeekHaven, IIIT Allahabad, with 167 pull requests merged from 36 contributors. I also mentored 120+ students in OpenCode.
-
-**The UX Research Playbook** is a 392-page guide I wrote and self-published for teams without a researcher.
-
-## What I work with
-
-<picture>
-  <source media="(max-width: 600px)" srcset="commit-blocks/stack-small.svg">
-  <img src="commit-blocks/stack.svg" width="100%" alt="Design: UX research, user flows, interface design, prototyping, design systems. Build: React, Next.js, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Redis, Docker, C++. Brand: logo and merch, copywriting, content strategy, social media. Tools: Figma, FigJam, Miro, Photoshop, Illustrator, Procreate.">
-</picture>
+<a href="https://github.com/opencodeiiita/GraphicGig"><picture><source media="(max-width: 600px)" srcset="art/graphicgig-small.svg"><img src="art/graphicgig.svg" width="100%" alt="GraphicGig: an OpenCode project I maintained, with 167 pull requests merged from 36 contributors."></picture></a>

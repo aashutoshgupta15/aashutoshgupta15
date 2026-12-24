@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 44" width="124" height="44" role="img" aria-label="LinkedIn">
+<style>@font-face{font-family:ag-text;src:url(data:font/woff2;base64,d09GMgABAAAAAAQYAA8AAAAACHAAAAO/AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgWQcKgZgP1NUQVRMAFwRCAqDTIMFATYCJAMgCxIABCAFhSAHIBsSBxEVpPdQfJXAw6F1SRgIEREJTkvxZ21g6jC0n7ivOaL6va1n3787UipPeRRCp2RR2BAVhQSXlEJ4nMHhUFHx7cnuq15Pf3ABzgL2ZWR2mRAToRhJ/Q+AyzkAknv9/0jPYlp+LCNOhRHwAvvEveOofJ/3Ghs8oC6jufAPDTetTQEGFhbFYw2xALN8GeXUtQyvDmhf0neHgCkAhRAZQmCCIz9sLSmjANrL2oEuaHGgv4BcNPZ1QQ4CgmPkGCVbRA0IfYRIEQmmBAenxkhJLfr72D2LlHRGwEnJblzSup7AwLpshpHgBEt1nbkyTa8BoCvrHMcA6oWVAHZPzeQYfvG2IMA/tXmYnYzrSNXVnv/fQPtKEAiQv7oMlpkiRE4ASxhYwW56+sdIDtydtAyQAnQ2UNtB5hhOFwFZogUNw2IBCKBAA0sEBJZwKWCGHCOVKkOjVu26erEtQ8Ptg91Zh+y3z55ioYNwn5sFIQfMgQnwCN4AdJi1MYRhqJMazTlztYybTEpUfDdMg9qXJ09o9ulT1fpjT+FaQ1lEu289Klr30+xzS+Xao0eYefz4a9ZjzOw2VJPmi7G0qzCEjWr/1doqQcWq1q7S7CXV+gU8XNaUFatKHBrVEoOCqpDOcAmwCWG2iWE7l0suYztsOCERDpMpXQnhwxkZ4YPtMamRFb7rbsX3suS5eGeeYG6f7pfmJeaHhogFRODnk+YlCAkV8w2/E5M7YyMHs3Mih+gPTU1rjg1uj1FKNPvjkik+Pz3aLdnJPTXEMtI9N0UUA+I8fxZdiUgqEZH1V/zLvcZM19zMxszM28zcFpOfBs9etf8RtAarp+4V30PiXzYvxtRRQGh4oZd3dYpnsUN6bFqkGOvinB6iAXCPQBfp1ttdp6t1Ir7lgvAeeB+17QH4yOfP+PbfyrsegyEGCCSkv24hLHo1kKX9WDlL8xlppScNenCF8fUlKv8lVgwSERjjzLfMMmvaUTTUKQCvcANi7DQYrasQhLgFzjkcEmFxg5R9GoRaQVlSIjlMcxkKqPMIhuR5DnPqvL8VC8p8E88CLw8MTY8QRZAM2usK6i/Q7uOGaB2AqfxwnTpxpEMActX4TYq8UMJxzRg7xV/sB87bJwE0W1HBjUL877Tvq9f1kBa9aHupFtufgMEIgpFHq9VIxlsrre1KJFRDNX1UbGxkgItkGihDNVr0DO3wRmAiRhMPPUr7jA5/cTHC6RCTTduYlztp+Go4X4HSjd/HRtD4QjkpMaVJhrInUbrx24Iz3K1aZdQCAA==) format('woff2')}
+text{white-space:pre}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card"><rect width="124" height="44" rx="10"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="124" height="44" fill="#0A0806"/>
+<rect x=".75" y=".75" width="122.5" height="42.500" rx="9.500" fill="#15110D" stroke="#5A4938" stroke-width="1.500"/>
+<text x="18" y="27.5" font-size="16" font-family="ag-text" fill="#FFF6EA" >LinkedIn</text>
+<path d="M94 27l9-9m-7.500 0h7.500v7.500" fill="none" stroke="#FFF6EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

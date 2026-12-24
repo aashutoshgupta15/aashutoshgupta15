@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 44" width="126" height="44" role="img" aria-label="Portfolio">
+<style>@font-face{font-family:ag-text;src:url(data:font/woff2;base64,d09GMgABAAAAAAQYAA8AAAAACFAAAAO+AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgVYcKgZgP1NUQVRMAGQRCAqDMIJsATYCJAMgCxIABCAFhSAHIBvzBsieg3HjXCIUJeLiWLaI/GpxOHz8Sjx8v/Z67tv3cUtICpAUoCSwiXElFCYToQsk45LxJdX9a673JWX8vJ/oEGkzyV5pPKEwRKoWEHyFrG71ZE0JhZnZe1M/QdKe/7EARp3GocQDmk26UMBiISsVg5npHIx+qRR7wn/x9+oP2unsqdS3aR3ZEyHs8JAhMrSFRwzZ1Qj0AySh0BACbdOI0BttnghsvlIkPdgsQ6UCcbnK9mAtAiFLmpK2eSgDZCQjDKOkktaq6XekZKuV2K9gpQY0rmi22ht9eRKrDqVZSGkhhEZNTYZU3UFmM8zRe3cBIKcJcRVqpA76KIAdtEicBlHwIQKu15Y9fjs8sRcpev6/o/gVMiAg/qUHwCR7UUJTgWFozENfZ7hDVJMb5xuEaomLpNihxqBlg1AQw2xGIUkxFiBAYk+6QlDnSnuBQbZqFpOpaerAWKQibmvQSgpewP2HqNRAhCYYBJR4hBeADEhS2itE/1b/nPvlQYO27dqwquz8+dPDrz/a7VRw9Zt69AssZd1Hz9+XpXbHTfk41V9ZlOn08e54dL/svOthl6c/nzv+/Vc8+v3bHR12Os1qUQfHHkrbXh+iPnz+/UbjxYM7Uv95yEU7yiMblNrp4d2ytL2rN9ySiTJqpTDTkkfOTGycOmBzaAw2a/iUcxuFm/4tULmXpv9Pm6682z7uAt+/+C8WBrYODowNDPAHBhFYP8a/wMzSjg36ff6goc8Y7XZs1PcDAcM+xmBzLTrmFyM6/UKYkoUFJydhvf66NPs8WP/57QxQe1wD/MwYuvDyjICG/vPXD02aVTvjrvj6W55D57efH87L8+VuADxAIUf97pfbgfyWdb/Xrij6oOcWYgDoPbDyp+HVrzSRfqIugeDXxWn/A2NgfJI7N9MMrrQZXHEYdvlL549NaT8Ig4A1OsBMpGkSGgRc1t9jhcgtvIQRRriJZIBuFFb5gGxGrETNmlhA3ZSocAOsiMOaaBoVD9DSL75imLXRgzE2Rt/5j7U+fjHDGAexmuoaCEREQEgCiWioQiy8kLCiHg4SwMJaqsoIxKiPaMBYHGROA0EwOCp8fHVNRENfCU8Z1lX+iWF1HVU1WA/B4avoWhbt8+FSJQYR2raur6OIJcEjICChZufnZ6deCkB3eZq9bainMdXD5jdhPSjIqlTtU2JYBydNgEeJR0wgGz7+o1JOOQ3HlHJ4gdt38GCsOj4/Gw8/BtFUVtSBDH2HVMVVJZkKSSrrRDqbykKw7iC2AqjQEggAAA==) format('woff2')}
+text{white-space:pre}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card"><rect width="126" height="44" rx="10"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="126" height="44" fill="#0A0806"/>
+<rect x=".75" y=".75" width="124.5" height="42.500" rx="9.500" fill="#FF7A1A" stroke="#FF7A1A" stroke-width="1.500"/>
+<text x="18" y="27.5" font-size="16" font-family="ag-text" fill="#0A0806" >Portfolio</text>
+<path d="M96 27l9-9m-7.500 0h7.500v7.500" fill="none" stroke="#0A0806" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
