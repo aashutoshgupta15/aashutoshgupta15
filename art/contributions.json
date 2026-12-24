@@ -1,0 +1,99 @@
+{
+ "since": "2023-10-29",
+ "pullRequests": 4,
+ "merged": 4,
+ "issues": 12,
+ "repositories": 25,
+ "contributedTo": 0,
+ "years": {
+  "2023": {
+   "total": 2,
+   "totalCommitContributions": 0,
+   "totalPullRequestContributions": 0,
+   "totalPullRequestReviewContributions": 0,
+   "totalIssueContributions": 0,
+   "restrictedContributionsCount": 0,
+   "days": {
+    "2023-10-29": 1,
+    "2023-11-04": 1
+   }
+  },
+  "2024": {
+   "total": 186,
+   "totalCommitContributions": 168,
+   "totalPullRequestContributions": 4,
+   "totalPullRequestReviewContributions": 0,
+   "totalIssueContributions": 12,
+   "restrictedContributionsCount": 0,
+   "days": {
+    "2024-02-05": 4,
+    "2024-12-14": 1,
+    "2024-12-16": 7,
+    "2024-12-17": 25,
+    "2024-12-18": 29,
+    "2024-12-19": 29,
+    "2024-12-20": 19,
+    "2024-12-21": 21,
+    "2024-12-22": 4,
+    "2024-12-23": 5,
+    "2024-12-24": 6,
+    "2024-12-25": 9,
+    "2024-12-26": 14,
+    "2024-12-27": 1,
+    "2024-12-28": 10,
+    "2024-12-29": 2
+   }
+  },
+  "2025": {
+   "total": 31,
+   "totalCommitContributions": 25,
+   "totalPullRequestContributions": 0,
+   "totalPullRequestReviewContributions": 0,
+   "totalIssueContributions": 0,
+   "restrictedContributionsCount": 0,
+   "days": {
+    "2025-06-05": 2,
+    "2025-06-07": 4,
+    "2025-06-13": 1,
+    "2025-07-02": 8,
+    "2025-07-13": 3,
+    "2025-07-31": 5,
+    "2025-08-01": 2,
+    "2025-08-02": 3,
+    "2025-12-19": 3
+   }
+  },
+  "2026": {
+   "total": 99,
+   "totalCommitContributions": 81,
+   "totalPullRequestContributions": 0,
+   "totalPullRequestReviewContributions": 0,
+   "totalIssueContributions": 0,
+   "restrictedContributionsCount": 0,
+   "days": {
+    "2026-02-24": 2,
+    "2026-02-25": 1,
+    "2026-02-27": 5,
+    "2026-03-03": 2,
+    "2026-03-25": 5,
+    "2026-04-18": 7,
+    "2026-04-25": 2,
+    "2026-05-01": 4,
+    "2026-05-02": 4,
+    "2026-05-21": 2,
+    "2026-07-20": 1,
+    "2026-07-24": 2,
+    "2026-07-26": 1,
+    "2026-07-27": 5,
+    "2026-07-29": 2,
+    "2026-08-09": 1,
+    "2026-08-10": 15,
+    "2026-10-05": 1,
+    "2026-10-06": 1,
+    "2026-11-20": 3,
+    "2026-12-23": 21,
+    "2026-12-24": 12
+   }
+  }
+ }
+}
