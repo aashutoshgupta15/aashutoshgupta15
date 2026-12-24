@@ -17,7 +17,7 @@ I like knowing a little about everything and a lot about solving things. I'm an 
 npx shadcn@latest add aashutoshgupta15/odd.pixels/commit-blocks
 ```
 
-**[GraphicGig](https://github.com/opencodeiiita/GraphicGig)** is an open source project I maintained at GeekHaven, IIIT Allahabad. I merged 167 pull requests from 36 contributors, and mentored 120+ students in OpenCode.
+**[GraphicGig](https://github.com/opencodeiiita/GraphicGig)** is an open source project I maintained at GeekHaven, IIIT Allahabad, with 167 pull requests merged from 36 contributors. I also mentored 120+ students in OpenCode.
 
 **The UX Research Playbook** is a 392-page guide I wrote and self-published for teams without a researcher.
 
